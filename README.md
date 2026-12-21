@@ -1,17 +1,24 @@
 # 📊 Operations Data Quality & SLA Monitor
 
-🚀 SQL and Power BI project analysing **1,000 submission batches covering 67,000+ records**to measure error rate, SLA breaches and exception handling, with a 🤖 Gemini assistant used for root cause analysis.
+🚀 SQL and Power BI project analysing **1,000 submission batches covering 67,000+ records** to measure error rate, SLA breaches and exception handling, with a 🤖 Gemini assistant used for root cause analysis.
 
 ![Power BI Dashboard](Dashboard.png)
 
 ---
 
 ## 🎯 Problem
-Operations teams process a high volume of submissions every day. Errors and delayed cases are usually spotted late, after the SLA has already been breached. This project builds a single view to track data quality and turnaround time so problem areas can be identified early.
+Operations teams process a high volume of records every day. Errors and delayed batches are usually spotted late, after the SLA has already been breached. This project builds a single view to track data quality and turnaround time so problem areas can be identified early.
+
+## 📈 Key Metrics
+- 📦 **Submission batches analysed:** 1,000
+- 📄 **Total records submitted:** 67,000+
+- 🐞 **Total errors found:** 5,000+
+- ❌ **Overall error rate:** 6.79%
+- ⏰ **SLA breach rate:** 26.30%
 
 ## 🗂️ Dataset
-- 📄 **1,000** operations submissions
-- 🏷️ Fields include submission date, team, process type, error status, error type, turnaround time and SLA status
+- 📄 **1,000** submission batches, each containing multiple records
+- 🏷️ Fields include Date, Department, Employee_Name, Process_Type, Records_Submitted, Errors_Found, Error_Rate, TAT_Hours, SLA_Breach and Exception_Flag
 - 💾 Source file: `Operations_Data.csv`
 
 ## 🛠️ Tools Used
@@ -23,16 +30,17 @@ Operations teams process a high volume of submissions every day. Errors and dela
 ## 🔍 What I Did
 - 🧹 Cleaned and validated the raw data using SQL
 - 🧮 Calculated overall error rate and SLA breach percentage
-- ⚖️ Compared performance across teams and process types
-- 🐞 Identified the most frequent error types
-- 🎛️ Built an interactive Power BI dashboard with filters for team, process and date
+- ⚖️ Compared performance across departments, employees and process types
+- 🐞 Identified the batches with unusually high error counts
+- 🎛️ Built an interactive Power BI dashboard with filters for department, process and date
 - 💡 Used Gemini to analyse the error pattern and suggest corrective actions
 
 ## 📌 Key Findings
-- 🎯 Errors were concentrated in a small number of process types rather than spread evenly
-- 🔁 A large share of SLA breaches came from cases that also had data errors, showing rework as the main cause of delay
-- 🐌 Exception cases took significantly longer to close than clean submissions
-- ✅ Fixing the top error types first would reduce both the error rate and SLA breaches
+- 🎯 Error rate varied by employee, from **5.34% (Sneha)** to **8.52% (Priya)**, showing a training and review gap rather than a pure volume problem
+- 🏢 SLA breaches were highest in the **Operations department at 27.72%** and lowest in **Sales at 24.35%**
+- ⏰ Overall **26.30%** of batches breached SLA, meaning roughly 1 in 4 batches was delivered late
+- ⚠️ A small number of batches had very high error counts, up to **24 errors in a single batch**, against a usual range of 0 to 4. These outlier batches need separate review
+- ✅ Targeted coaching for high error rate employees and extra review for outlier batches would reduce both the error rate and SLA breaches
 
 ## 🤖 Gemini Root Cause Analysis
 The aggregated error summary was given to Gemini to identify likely root causes and suggest process fixes.
