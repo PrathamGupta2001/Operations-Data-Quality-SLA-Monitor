@@ -1,8 +1,8 @@
 # 📊 Operations Data Quality & SLA Monitor
 
-🚀 SQL and Power BI project analysing **1,000 operations submissions** to measure error rate, SLA breaches and exception handling, with a 🤖 Gemini assistant used for root cause analysis.
+🚀 SQL and Power BI project analysing **1,000 submission batches covering 67,000+ records**to measure error rate, SLA breaches and exception handling, with a 🤖 Gemini assistant used for root cause analysis.
 
-![Power BI Dashboard]
+![Power BI Dashboard](Dashboard.png)
 
 ---
 
