@@ -12,7 +12,7 @@ Operations teams process a high volume of records every day. Errors and delayed 
 ## 📈 Key Metrics
 - 📦 **Submission batches analysed:** 1,000
 - 📄 **Total records submitted:** 67,000+
-- 🐞 **Total errors found:** 5,000+
+- 🐞 **Total errors found:** 4,500+
 - ❌ **Overall error rate:** 6.79%
 - ⏰ **SLA breach rate:** 26.30%
 
